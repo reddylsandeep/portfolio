@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakshmi Sandeep - Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5; /* Light gray background */
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.5rem;
+        }
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1a202c;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: #4c51bf; /* Indigo */
+            border-radius: 2px;
+        }
+        .nav-link {
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #4c51bf; /* Indigo */
+            transform: translateY(-2px);
+        }
+        .btn-primary {
+            background-color: #4c51bf; /* Indigo */
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #3c429a; /* Darker Indigo */
+            transform: translateY(-2px);
+        }
+        .card {
+            background-color: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 2rem;
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .project-card {
+            background-color: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%; /* Ensure cards in a grid have equal height */
+        }
+        .skill-item {
+            background-color: #e2e8f0; /* Gray-200 */
+            color: #2d3748; /* Gray-800 */
+            padding: 0.5rem 1rem;
+            border-radius: 9999px; /* Full rounded corners */
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .skill-item:hover {
+            background-color: #4c51bf; /* Indigo */
+            color: white;
+        }
+    </style>
+</head>
+<body class="scroll-smooth">
+    <!-- Header -->
+    <header class="bg-white shadow-md py-4 sticky top-0 z-50">
+        <div class="container flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-gray-900">Lakshmi Sandeep</h1>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#about" class="nav-link text-gray-700 hover:text-indigo-700 text-lg font-medium">About</a></li>
+                    <li><a href="#skills" class="nav-link text-gray-700 hover:text-indigo-700 text-lg font-medium">Skills</a></li>
+                    <li><a href="#projects" class="nav-link text-gray-700 hover:text-indigo-700 text-lg font-medium">Projects</a></li>
+                    <li><a href="#contact" class="nav-link text-gray-700 hover:text-indigo-700 text-lg font-medium">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="bg-gradient-to-r from-indigo-600 to-purple-700 text-white py-20 md:py-32 text-center">
+        <div class="container">
+            <h2 class="text-4xl md:text-6xl font-extrabold mb-4 animate-fade-in-down">Hello, I'm Lakshmi Narayana Reddy Gari Sandeep</h2>
+            <p class="text-xl md:text-2xl mb-8 animate-fade-in-up">A passionate Software Engineer dedicated to crafting innovative solutions.</p>
+            <a href="#projects" class="btn-primary text-lg inline-block animate-fade-in-up-delay">View My Work</a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-16 md:py-24 bg-gray-50">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center md:space-x-12">
+                <div class="md:w-1/3 mb-8 md:mb-0">
+                    <!-- Updated image source to the newly uploaded photo -->
+                    <img src="sandeep.jpg" alt="Lakshmi Sandeep" class="rounded-full w-48 h-48 object-cover shadow-lg">
+
+                </div>
+                <div class="md:w-2/3 text-lg text-gray-700 leading-relaxed">
+                    <p class="mb-4">
+                        To apply my programming and web development skills in a dynamic software engineering role, contributing to innovative solutions and organization growth.
+                    </p>
+                    <p class="mb-4">
+                        I hold a B.Tech in Computer Science and Engineering from Kandula Srinivasa Reddy Memorial College of Engineering (11/2021-06/2024, CGPA: 7.7). Prior to that, I completed a Diploma in Mechanical Engineering from Sri CV Raman Institute of Technology and Sciences (06/2018-03/2021, CGPA: 7.4).
+                    </p>
+                    <p>
+                        I am passionate about building robust and scalable applications, constantly learning new technologies, and solving complex problems. My experience spans full-stack development, with a strong foundation in Java, web technologies, and database management.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 md:py-24">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="card grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 text-center">
+                <div class="skill-item">JavaSE, JavaEE</div>
+                <div class="skill-item">C#</div>
+                <div class="skill-item">Oracle</div>
+                <div class="skill-item">MySQL</div>
+                <div class="skill-item">HTML5</div>
+                <div class="skill-item">CSS</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">Data Structures and Algorithms</div>
+                <div class="skill-item">OOPs (Java)</div>
+                <div class="skill-item">DBMS</div>
+                <div class="skill-item">SpringCore</div>
+                <div class="skill-item">SpringBoot</div>
+                <div class="skill-item">Microservices</div>
+                <div class="skill-item">Github</div>
+                <div class="skill-item">Maven</div>
+                <div class="skill-item">JUnit</div>
+                <div class="skill-item">Post Man</div>
+                <div class="skill-item">Swagger</div>
+                <div class="skill-item">AWS IAM</div>
+                <div class="skill-item">AWS S3</div>
+                <div class="skill-item">AWS EC2</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 md:py-24 bg-gray-50">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1: KSRMCE Sessional Marks Card Application -->
+                <div class="project-card">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">KSRMCE Sessional Marks Card Application</h3>
+                        <p class="text-gray-700 mb-4">
+                            Automated the sessional marks card generation process for KSRMCE, reducing manual effort and time.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-600 mb-4">
+                            <li>Automates mid-terms, quiz, and assessment calculations.</li>
+                            <li>Manages quiz and assignment records efficiently.</li>
+                            <li>Generates sessional marks card reports automatically.</li>
+                            <li>Sends email notifications to students.</li>
+                            <li>Visualizes students' average scores using graphical representation.</li>
+                        </ul>
+                        <p class="text-sm font-medium text-gray-800">
+                            <span class="font-semibold">Tech Stack:</span> Java, HTML, CSS, JavaScript, MySQL
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 2: Social Media Blog API -->
+                <div class="project-card">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Social Media Blog API (Revature Pre-Training)</h3>
+                        <p class="text-gray-700 mb-4">
+                            Developed the backend for a micro-blogging platform with user authentication and message management.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-600 mb-4">
+                            <li>Designed secure login and registration endpoints with validations.</li>
+                            <li>Built REST API endpoints for message creation, update, deletion, and retrieval.</li>
+                            <li>Applied MVC-based 3-layer design for separation of concerns.</li>
+                            <li>Implemented service and DAO layers for MySQL database interaction using JDBC.</li>
+                            <li>Handled edge cases and ensured data integrity with SQL schema and foreign key constraints.</li>
+                        </ul>
+                        <p class="text-sm font-medium text-gray-800">
+                            <span class="font-semibold">Tech Stack:</span> Java, JDBC, REST APIs, MySQL, Postman, Git
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 3: Layered Application using SpringBoot -->
+                <div class="project-card">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Mini Project: Layered Application using SpringBoot</h3>
+                        <p class="text-gray-700 mb-4">
+                            Developed a multi-layered application to enhance scalability, maintainability, and modularity.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-600 mb-4">
+                            <li>Implemented Presentation, Business Logic, Data Access, and Database layers.</li>
+                            <li>Used application layer design pattern with Spring, OracleDB, and HikariCP.</li>
+                        </ul>
+                        <p class="text-sm font-medium text-gray-800">
+                            <span class="font-semibold">Tech Stack:</span> Spring, OracleDB, HikariCP, JDBC
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 4: Performing CRUD Operations -->
+                <div class="project-card">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Mini Project: Performing CRUD Operations</h3>
+                        <p class="text-gray-700 mb-4">
+                            Developed a CRUD-based web application for managing employee records.
+                        </p>
+                        <ul class="list-disc list-inside text-gray-600 mb-4">
+                            <li>Implemented database connectivity using JPA/Hibernate Spring Boot.</li>
+                            <li>Enabled Create, Read, Update, and Delete (CRUD) operations.</li>
+                            <li>Implemented dynamic search for filtered results and pagination for data presentation.</li>
+                        </ul>
+                        <p class="text-sm font-medium text-gray-800">
+                            <span class="font-semibold">Tech Stack:</span> SpringBoot, MySQL, JPA/Hibernate
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Me Section -->
+    <section id="contact" class="py-16 md:py-24 bg-gradient-to-r from-indigo-600 to-purple-700 text-white">
+        <div class="container text-center">
+            <h2 class="section-title text-white">Get In Touch</h2>
+            <p class="text-xl mb-8">Have a question or want to work together? Feel free to reach out!</p>
+            <div class="flex flex-col items-center space-y-4">
+                <a href="mailto:lakshminarayanasandeep@gmail.com" class="btn-primary text-lg inline-flex items-center space-x-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-2 4v7a2 2 0 01-2 2H5a2 2 0 01-2-2v-7m3.333-4H20a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2h12.667z" />
+                    </svg>
+                    <span>Send Me an Email</span>
+                </a>
+                <p class="text-lg">Or connect with me on:</p>
+                <div class="flex space-x-6">
+                    <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank" class="text-white hover:text-indigo-200 transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.98v16h4.98v-8.399c0-4.67 6.022-4.759 6.022 0v8.399h4.978v-10.133c0-7.691-9.294-7.119-11.018-3.542v-2.125z"/>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/your-github-profile" target="_blank" class="text-white hover:text-indigo-200 transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.835 2.809 1.305 3.493.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.333-5.466-5.931 0-1.311.469-2.381 1.236-3.221-.124-.3-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.046.138 3.003.404 2.293-1.552 3.301-1.23 3.301-1.23.652 1.652.241 2.876.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576c4.765-1.589 8.192-6.086 8.192-11.385 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 text-center">
+        <div class="container">
+            <p>&copy; 2024 Lakshmi Sandeep. All rights reserved.</p>
+            <p class="mt-2">Built with <span class="text-red-500">&hearts;</span> and Tailwind CSS</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
